@@ -12,7 +12,6 @@
 
 I’m a GIS developer with 5+ years of experience in **utility GIS** and **municipal geoinformatics**. I build scalable GIS solutions end to end: data modelling, enterprise geodatabases, automation, spatial web services and WebGIS applications.
 
-📍 Based in Iran · 🇩🇪 Relocating to Germany and open to GIS / WebGIS developer roles
 
 ## Selected impact
 
