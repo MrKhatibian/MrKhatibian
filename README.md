@@ -1,61 +1,69 @@
-<h1 align="center">Hi 👋, I'm Mohammad Khatibian</h1>
-<h3 align="center">GIS & WebGIS Developer | ArcGIS Enterprise Specialist | Utility Network Expert</h3>
-
-<!--<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mrkhatibian&label=Profile%20views&color=0e75b6&style=flat" alt="mrkhatibian" />
-  <img src="https://img.shields.io/badge/Relocating%20to-Germany-black?style=flat&labelColor=black&color=e00" alt="relocation" />
-</p>-->
+<h1 align="center">Mohammad Khatibian</h1>
+<h3 align="center">GIS & WebGIS Developer · ArcGIS Enterprise · Utility GIS</h3>
 
 <p align="center">
-GIS Consultant and WebGIS developer with 5+ years of experience designing, building, and administering
-enterprise GIS platforms for utility, energy, and infrastructure organizations. Skilled in
-<b>ArcGIS Enterprise</b>, <b>ArcGIS API for JavaScript</b>, <b>ASP.NET Core</b>, and spatial databases,
-with a strong track record in geodata quality management and utility network documentation.
+  <a href="https://mrkhatibian.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:mr.khatibian98@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 🔭 Currently
+## About me
 
-- Working as a **GIS Developer**, building enterprise WebGIS applications and administering ArcGIS Enterprise environments (Portal for ArcGIS, ArcGIS Server, Data Store, Server Federation)
-- Automating GIS workflows with **ArcGIS Pro / ArcGIS Desktop extensions**, cutting analysis and editing time by up to 35%
-- Managing spatial databases with **1M+ utility network asset records** and driving geodata quality improvements
-- Actively exploring opportunities in the **German GIS / utility network documentation** market
+I’m a GIS developer with 5+ years of experience in **utility GIS** and **municipal geoinformatics**. I build scalable GIS solutions end to end: data modelling, enterprise geodatabases, automation, spatial web services and WebGIS applications.
 
-### 🧰 What I work with
+📍 Based in Iran · 🇩🇪 Relocating to Germany and open to GIS / WebGIS developer roles
 
-**Enterprise GIS & WebGIS**
-![ArcGIS](https://img.shields.io/badge/-ArcGIS%20Enterprise-2C7AC3?style=flat) ![ArcGIS Server](https://img.shields.io/badge/-ArcGIS%20Server-2C7AC3?style=flat) ![GeoServer](https://img.shields.io/badge/-GeoServer-3E9C35?style=flat) ![Portal for ArcGIS](https://img.shields.io/badge/-Portal%20for%20ArcGIS-2C7AC3?style=flat) ![QGIS](https://img.shields.io/badge/-QGIS-589632?style=flat)
+## Selected impact
 
-**Geospatial Development**
-![ArcGIS API for JS](https://img.shields.io/badge/-ArcGIS%20API%20for%20JS-2C7AC3?style=flat) ![Leaflet](https://img.shields.io/badge/-Leaflet-199900?style=flat) ![Mapbox](https://img.shields.io/badge/-Mapbox-000000?style=flat) ![OpenLayers](https://img.shields.io/badge/-OpenLayers-1F6B75?style=flat) ![ASP.NET Core](https://img.shields.io/badge/-ASP.NET%20Core-512BD4?style=flat) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat)
+| Area | What I delivered |
+|---|---|
+| **Cadastre & property tax** | Built a geodatabase for 200,000+ parcels and a Python/ArcPy valuation model, cutting tax calculation from 1–2 months to 1 day |
+| **WebGIS platform** | Developed a platform with 25+ services, used daily by 90+ users |
+| **Building permits** | Linked digitised parcel data with zoning plans, shortening processing by about a week |
+| **Utility data quality** | Administered 500,000+ geodata records and raised data quality to 92% |
+| **Network operations** | Built a WebGIS app for monitoring and editing (50+ daily users) and published 20+ services |
+| **Smart metering** | Designed a data pipeline between 20,000+ meters and GIS |
 
-**Spatial Data & Databases**
-![SQL Server](https://img.shields.io/badge/-SQL%20Server%20Spatial-CC2927?style=flat) ![PostGIS](https://img.shields.io/badge/-PostGIS-336791?style=flat) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+## Tech stack
 
-**Standards & Services**
-![WMS](https://img.shields.io/badge/-WMS-555555?style=flat) ![WFS](https://img.shields.io/badge/-WFS-555555?style=flat) ![REST APIs](https://img.shields.io/badge/-REST%20APIs-555555?style=flat)
+**GIS platforms**<br>
+![ArcGIS Enterprise](https://img.shields.io/badge/ArcGIS%20Enterprise-2C7AC3?style=flat-square)
+![Portal for ArcGIS](https://img.shields.io/badge/Portal%20for%20ArcGIS-2C7AC3?style=flat-square)
+![ArcGIS Server](https://img.shields.io/badge/ArcGIS%20Server-2C7AC3?style=flat-square)
+![GeoServer](https://img.shields.io/badge/GeoServer-3E9C35?style=flat-square)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
 
-**Other Tools**
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white) ![AutoCAD/Civil 3D](https://img.shields.io/badge/-AutoCAD%2FCivil%203D-E51937?style=flat)
+**Development**<br>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python%20%2F%20ArcPy-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![ArcGIS Pro SDK](https://img.shields.io/badge/ArcGIS%20Pro%20SDK-2C7AC3?style=flat-square)
+![ArcObjects](https://img.shields.io/badge/ArcObjects-2C7AC3?style=flat-square)
 
-### 💡 Highlights
+**Web mapping**<br>
+![ArcGIS Maps SDK for JavaScript](https://img.shields.io/badge/ArcGIS%20Maps%20SDK%20for%20JS-2C7AC3?style=flat-square)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![OpenLayers](https://img.shields.io/badge/OpenLayers-1F6B75?style=flat-square&logo=openlayers&logoColor=white)
+![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white)
 
-- 🏗️ Designed and delivered **4 interactive WebGIS applications** improving planning and utility data access for 200+ municipal staff
-- ⚙️ Built backend services, REST APIs, and role-based authentication with ASP.NET Core for enterprise spatial data delivery
-- 📡 Published and maintained **30+ GIS web services** (WMS, WFS, REST) for real-time power grid geodata
-- 📊 Improved and validated **1M+ utility asset records**, raising geodata quality to 92%
-- 🗺️ Ran spatial analyses (buffering, overlay, network analysis) that reduced maintenance downtime by 12%
+**Data & standards**<br>
+![SQL Server](https://img.shields.io/badge/SQL%20Server%20Spatial-CC2927?style=flat-square)
+![PostGIS](https://img.shields.io/badge/PostgreSQL%20%2F%20PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
+![OGC](https://img.shields.io/badge/WMS%20%2F%20WFS-555555?style=flat-square)
+![REST](https://img.shields.io/badge/REST%20APIs-555555?style=flat-square)
 
-### 🎓 Background
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD%20%2F%20Civil%203D-E51937?style=flat-square)
 
-- B.Sc. in Surveying Engineering — Noshirvani University of Technology (NIT), Iran
-- Esri Certifications: GIS Analysis, Spatial Data Science, GIS, Cartography
-- Languages: English, Persian (native)
+## Education & certifications
 
-### 📫 Let's connect
+- **B.Sc. Surveying Engineering**, Noshirvani University of Technology, Iran (2016–2021)
+- **Esri certificates:** GIS Analysis · Spatial Data Science · GIS for Climate · Cartography
 
-<p align="left">
-  <a href="https://mrkhatibian.github.io" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:mr.khatibian98@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-</p>
+## Languages
+
+German (B2) · English (A2–B1) · Persian (native)
